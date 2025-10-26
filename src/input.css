@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --breakpoint-sm: 30rem;
+  --breakpoint-md: 45rem
+  --breakpoint-lg: 62rem;
+}
+
+
+@layer base{
+     h1,h2,h3,h4,p,li,a,span{
+        font-family: 'Inter', sans-serif;
+        color: white;
+    }
+    a{
+        font-weight: 500;
+        font-size: 18px;
+    }
+    h1{
+        font-weight: 800;
+        font-size: 66px;
+        line-height: 96px;
+    }
+    h2{
+        font-weight: 700;
+        font-size: 50px;
+        line-height: 70px;
+        margin-bottom: 16px;
+    }
+
+    p{
+        font-weight: 400;
+        font-size: 20px;
+    }
+    button{
+        background-color: white;
+        font-family: 'Inter', sans-serif;
+        color: black;
+        border-radius: 40px;
+        padding: 20px 50px;
+        font-family: 'Inter', sans-serif;
+        font-weight: 700;
+        font-size: 18px;
+        transition: 0.1s;
+    }
+    button:hover{
+        background-color: rgb(139, 225, 240);
+        box-shadow: 5px 5px 20px rgb(0, 0, 0);
+    }
+    h3{
+        font-weight: 700;
+        font-size: 24px;
+    }
+    h4{
+        font-weight: 700;
+        font-size: 36px;
+    }
+    input{
+        width: 530px;
+        height: 68px;
+        padding-left: 30px;
+        box-sizing: border-box;
+        border: solid black 2px;
+        border-radius: 40px;
+    }
+    footer ul li{
+        margin-bottom: 24px;
+    }
+}
+@layer components{
+    .container{
+        width: auto;
+        margin: auto;
+        padding: auto;
+    }
+    .title{
+        margin: auto;
+        text-align: center;
+        margin-bottom: 70px;
+        width: auto;
+        @apply lg:w-[820px]
+    }
+    .cards p{
+        font-size: 16px;
+        margin: 10px 0px;
+    }
+
+    .menu-items ul li{
+        border-bottom: 4px solid rgba(255, 255, 255, 0);
+        border-radius: 10px;
+        padding: 0px 20px;
+        transition: 0.1s ease-in-out;
+    }
+    .menu-items ul li:hover{
+        border-bottom: 4px solid white;
+        border-radius: 10px;
+        padding: 0px 20px;
+        font-weight: 700;
+    }
+    .img{
+        transition: 0.2s ease-in-out;
+    }
+    .cards:hover > .img{
+        transform: scale(1.15) rotate(45deg);
+    }
+    .subscribe:hover{
+        box-shadow: 0 2px 4px black;
+        background-color: rgb(101, 32, 32) !important;
+    }
+    .playbutton-main{
+        animation: animate-pulse 3s linear infinite;
+        cursor: pointer;
+    }
+    @keyframes animate-pulse{
+        0%{
+            box-shadow: 0 0 0 0 rgba(96, 42, 28, 0.7),  0 0 0 0 rgba(96,42,28,0.7);
+        }
+        40%{
+            box-shadow: 0 0 0 50px rgba(255,109,74,0.0),  0 0 0 0 rgba(95,40,25,0.7);
+        }
+        80%{
+            box-shadow: 0 0 0 50px rgba(255,109,74,0.0),  0 0 0 30px rgba(255,109,74,0);
+        }
+        100%{
+            box-shadow: 0 0 0 0 rgba(255,109,74,0.0),  0 0 0 30px rgba(255,109,74,0);
+        }
+    }
+}
+
